@@ -169,8 +169,6 @@ elopementsAppServer <- function(id) {
         ggsave(file, plot = plotInput(), width = 10, height = 7.5)
       }
     )
-  })
-
     # Generate VI() description for accessibility
     output$plot_vi <- renderUI({
       dat <- user_data()
@@ -186,7 +184,7 @@ elopementsAppServer <- function(id) {
       }, error = function(e) "No description available.")
       tags$pre(paste(desc, collapse = "\n"))
     })
-  }
-
+  })
+}
 # Helper for default value if NULL
 `%||%` <- function(a, b) if (!is.null(a)) a else b
