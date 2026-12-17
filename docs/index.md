@@ -56,3 +56,8 @@ Plots can be downloaded as PDF. The application does not replace professional as
 Module UI functions documented in the project include `procrastinationAppUI(id)`, `physicalAggressionsAppUI(id)`, `touchingAppUI(id)`, `elopementsAppUI(id)`, and `inappropriateVocalizationsAppUI(id)`. Each has a matching `...AppServer(id)` function. The `id` argument namespaces the module instance in Shiny.
 
 See the [README](https://github.com/mrhunsaker/ShinyBehaviorApps/blob/main/README.md) for the project overview and [source code](https://github.com/mrhunsaker/ShinyBehaviorApps) for implementation details.
+
+## Module reference
+
+- [Behavior tracking module reference](module-reference.md) — current navigation, module responsibilities, CSV schema, and interpretation notes.
+- [Main app source](https://github.com/mrhunsaker/ShinyBehaviorApps/blob/main/app.R)
