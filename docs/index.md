@@ -38,12 +38,14 @@ The modules accept data pasted as CSV text. The common layout is:
 
 ```csv
 Session,Date,Condition,Total
-1,2023-01-01,baseline,5
-2,2023-01-02,baseline,6
-3,2023-01-03,intervention,3
+1,2025-01-06,pre,5
+2,2025-01-07,pre,6
+3,2025-01-08,post1,3
 ```
 
 Use **Load Data** after pasting. Column names and accepted phase labels can vary by module; check the [module reference](module-reference.md) and selected module source.
+
+- [Sample data and measurement conventions](sample-data-and-measurement.md) — field definitions, operational measurement choices, quality checks, and privacy guidance.
 
 ## Accessibility and interpretation
 
