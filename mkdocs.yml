@@ -1,0 +1,6 @@
+site_name: ShinyBehaviorApps
+site_description: Initial project documentation.
+repo_url: https://github.com/mrhunsaker/ShinyBehaviorApps
+
+theme:
+  name: catppuccin
