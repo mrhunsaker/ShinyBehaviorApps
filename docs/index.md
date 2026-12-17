@@ -1,30 +1,30 @@
 # ShinyBehaviorApps
 
-A collection of modular R Shiny applications for recording and visualizing behavior data. The tools are intended for educators, clinicians, and researchers who need a straightforward way to enter session-level observations and review trends.
+A collection of modular R Shiny applications for recording and visualizing behavior data. The tools are intended for educators, clinicians, and researchers who need to enter session-level observations and review trends.
 
 [Source repository](https://github.com/mrhunsaker/ShinyBehaviorApps) · [Issues](https://github.com/mrhunsaker/ShinyBehaviorApps/issues)
 
 ## Included modules
 
-The main application in `app.R` brings together these behavior-tracking modules:
+The main application in `app.R` mounts five behavior-tracking modules:
 
 - **Procrastination** — total time spent procrastinating per session.
 - **Physical aggression** — count of physical-aggression incidents.
 - **Touching students or staff** — count of recorded touching incidents.
-- **Elopement** — duration or count, selectable through a metric toggle.
-- **Inappropriate vocalizations** — count of recorded vocalization incidents.
+- **Elopement** — duration or count, selected through a metric control.
+- **Inappropriate vocalizations** — count of recorded incidents.
 
-Each module has a UI function and a corresponding server function. The module UI provides data entry, a plot, and a descriptive-text region; the server logic parses the entered data, updates the visualization, and generates a text description.
+Each module has a UI function and a corresponding server function. The module UI provides data entry, a plot, and a descriptive-text region.
 
 ## Run locally
 
-Requirements include R 4.0 or newer, Shiny, ggplot2, and (optionally) BrailleR for enhanced plot descriptions.
+Install R 4.0 or newer and the packages used by the application:
 
 ```r
 install.packages(c("shiny", "ggplot2", "BrailleR"))
 ```
 
-Clone or download the repository, open an R session in the project directory, and run:
+From the repository root:
 
 ```r
 shiny::runApp("app.R")
@@ -34,7 +34,7 @@ You can also open `app.R` in RStudio and run the application from the IDE.
 
 ## Entering observations
 
-The modules accept data pasted as CSV text. The documented common column layout is:
+The modules accept data pasted as CSV text. The common layout is:
 
 ```csv
 Session,Date,Condition,Total
@@ -43,27 +43,16 @@ Session,Date,Condition,Total
 3,2023-01-03,intervention,3
 ```
 
-Use the **Load Data** control after pasting the data. The application then refreshes the plot and its description. The example is illustrative; ensure the column names and values match the selected module's instructions and the behavior metric being recorded.
+Use **Load Data** after pasting. Column names and accepted phase labels can vary by module; check the [module reference](module-reference.md) and selected module source.
 
-## Accessibility and output
+## Accessibility and interpretation
 
-The project uses semantic HTML and ARIA attributes, keyboard-operable controls, and descriptive text associated with plots. BrailleR's `VI()` function can provide enhanced visual interpretation when the package is installed; the application also provides a summary fallback. Plot descriptions are placed in a live region to make updated information more discoverable to screen-reader users.
+The project uses semantic HTML, ARIA attributes, keyboard-operable controls, and descriptive text associated with plots. BrailleR's `VI()` function can provide enhanced visual interpretation when installed; the application also provides a summary fallback. Plots can be downloaded as PDF.
 
-Plots can be downloaded as PDF. The application does not replace professional assessment or a validated data-collection protocol; define operational definitions and recording procedures consistently before comparing sessions.
+Define target behaviors operationally and apply consistent observation procedures before comparing sessions. A phase marker does not establish that an intervention caused a change.
 
 ## Developer reference
 
-Module UI functions documented in the project include `procrastinationAppUI(id)`, `physicalAggressionsAppUI(id)`, `touchingAppUI(id)`, `elopementsAppUI(id)`, and `inappropriateVocalizationsAppUI(id)`. Each has a matching `...AppServer(id)` function. The `id` argument namespaces the module instance in Shiny.
-
-See the [README](https://github.com/mrhunsaker/ShinyBehaviorApps/blob/main/README.md) for the project overview and [source code](https://github.com/mrhunsaker/ShinyBehaviorApps) for implementation details.
-
-## Module reference
-
-- [Behavior tracking module reference](module-reference.md) — current navigation, module responsibilities, CSV schema, and interpretation notes.
+- [Behavior tracking module reference](module-reference.md)
 - [Main app source](https://github.com/mrhunsaker/ShinyBehaviorApps/blob/main/app.R)
-
-
-## Module reference
-
-- [Behavior tracking module reference](module-reference.md) — current navigation, module responsibilities, CSV schema, and interpretation notes.
-- [Main app source](https://github.com/mrhunsaker/ShinyBehaviorApps/blob/main/app.R)
+- [Repository README](https://github.com/mrhunsaker/ShinyBehaviorApps/blob/main/README.md)
