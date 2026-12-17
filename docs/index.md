@@ -61,3 +61,9 @@ See the [README](https://github.com/mrhunsaker/ShinyBehaviorApps/blob/main/READM
 
 - [Behavior tracking module reference](module-reference.md) — current navigation, module responsibilities, CSV schema, and interpretation notes.
 - [Main app source](https://github.com/mrhunsaker/ShinyBehaviorApps/blob/main/app.R)
+
+
+## Module reference
+
+- [Behavior tracking module reference](module-reference.md) — current navigation, module responsibilities, CSV schema, and interpretation notes.
+- [Main app source](https://github.com/mrhunsaker/ShinyBehaviorApps/blob/main/app.R)
