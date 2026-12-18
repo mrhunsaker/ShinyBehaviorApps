@@ -106,3 +106,4 @@ app_not_following_directions_server <- function(input, output, session) {
     }, error = function(e) "No description available.")
     tags$pre(paste(desc, collapse = "\n"))
   })
+}
