@@ -58,3 +58,8 @@ Define target behaviors operationally and apply consistent observation procedure
 - [Behavior tracking module reference](module-reference.md)
 - [Main app source](https://github.com/mrhunsaker/ShinyBehaviorApps/blob/main/app.R)
 - [Repository README](https://github.com/mrhunsaker/ShinyBehaviorApps/blob/main/README.md)
+
+
+## Automated validation
+
+The `.github/workflows/r-validation.yml` workflow parses all repository R source files on pushes and pull requests to `main`. This caught and corrected incomplete server-function closures in two modules. The workflow validates syntax only; it does not launch Shiny, connect to external data sources, test reactive behavior, or assess measurement validity. Continue to test module behavior with synthetic CSV data in a local Shiny session.
