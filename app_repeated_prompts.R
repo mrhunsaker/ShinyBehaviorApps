@@ -113,3 +113,4 @@ app_repeated_prompts_server <- function(input, output, session) {
     }, error = function(e) "No description available.")
     tags$pre(paste(desc, collapse = "\n"))
   })
+}
